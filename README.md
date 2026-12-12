@@ -11,6 +11,16 @@ The goal of this analysis was to track how adult obesity (`Q036`) and physical i
 - **Tools:** Python (`pandas`, `matplotlib`, `seaborn`, `scipy`), SQLite, Microsoft Excel, and Looker Studio.
 - **Live Dashboard:** [View Interactive Looker Studio Dashboard](https://datastudio.google.com/reporting/12d4cde0-dccc-45d2-8718-698fd7c5477a)
 
+## Video Presentations & Code Walkthrough (Loom)
+
+### Slide Presentation
+- **[Part 1: Presentation](https://www.loom.com/share/3ab4a5b5ab394dc298cdb39e6356cf40)**
+- **[Part 2: Presentation](https://www.loom.com/share/7b07f21e78874431b174722b81df367f)**
+- **[Part 3: Presentation](https://www.loom.com/share/c2478d6e48ae41d2942d556c955933c2)**
+
+### Code Walkthrough
+- **[Part 1: Reusable Data Cleaning Pipeline (`src/cleaning.py`)](https://www.loom.com/share/710fb06592f54a00a8c9d9b0d1a40a91)**
+
 ## Main Findings
 - **Adult obesity increased steadily:** Across all 54 states and territories, the unweighted average for adult obesity rose every year from 27.59% in 2011 to 29.83% in 2016 (+2.24 percentage points), with a six-year average of 28.75%.
 - **Physical inactivity alternated by year:** Mean physical inactivity averaged 24.73% overall, moving between higher odd years (around 25.7% to 26.3%) and lower even years (around 22.9% to 23.9%) because certain survey modules are asked every second year.
